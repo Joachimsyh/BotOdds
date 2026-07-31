@@ -1,0 +1,37 @@
+{
+  "type": "object",
+  "fields": {
+    "robot_name": {
+      "type": "text",
+      "description": "Robot competing in the fight."
+    },
+    "opponent": {
+      "type": "text",
+      "description": "Opposing robot."
+    },
+    "fight_status": {
+      "type": "text",
+      "description": "confirmed_result only when the official source explicitly states the outcome; otherwise upcoming_match or unknown."
+    },
+    "result": {
+      "type": "text",
+      "description": "win or loss only when explicitly confirmed by an official source; otherwise blank."
+    },
+    "method": {
+      "type": "text",
+      "description": "KO, decision, or another method only when explicitly stated; otherwise blank."
+    },
+    "episode_or_date": {
+      "type": "text",
+      "description": "Episode number, publication date, or fight date when available."
+    },
+    "source_url": {
+      "type": "url",
+      "description": "Public official source URL."
+    },
+    "source_excerpt": {
+      "type": "text",
+      "description": "Relevant text supporting this record."
+    }
+  }
+}
